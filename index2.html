@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind and Alpine JS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="//unpkg.com/alpinejs" defer></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <div class="container mx-auto p-4">
+        <h1 class="text-4xl font-bold text-center text-blue-600">
+            Welcome to my page!
+        </h1>
+
+        <div x-data="{ message: 'I love Alpine.js' }" class="mt-8 p-4 bg-white rounded-lg shadow-md text-center">
+            <h2 class="text-2xl" x-text="message"></h2>
+            <button @click="message = 'Alpine.js is awesome!'" class="mt-4 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-700">
+                Click me
+            </button>
+        </div>
+
+        <div class="mt-8 text-center">
+            <p class="text-lg">This page is styled with <a href="https://tailwindcss.com/" class="text-blue-500 hover:underline">Tailwind CSS</a>.</p>
+        </div>
+    </div>
+
+</body>
+</html>
